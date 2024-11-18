@@ -20,4 +20,5 @@ jiascheduler 执行脚本的节点不需要都在同一个网络，其内部设�
 ./jiascheduler-agent --comet-addr ws://115.159.194.153:3000 --assign-username guest --assign-password guest --ssh-user your_ssh_user --ssh-port 22 --ssh-password your_ssh_user_password --namespace home
 ```
 
+jiascheduler服务器并不会保存你的电脑的密码
 
