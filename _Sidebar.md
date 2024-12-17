@@ -1,1 +1,1 @@
-## install
+## [install](./安装.md)
