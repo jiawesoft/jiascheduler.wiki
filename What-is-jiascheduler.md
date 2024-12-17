@@ -1,1 +1,0 @@
-Jiascheduler is a high-performance, scalable, dynamically configured job scheduler developed with rust
